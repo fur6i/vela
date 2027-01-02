@@ -20,7 +20,7 @@
     "release": "electron-builder --win nsis portable --publish never"
   },
   "dependencies": {
-    "@ghostery/adblocker-electron": "2.20.3",
+    "@ghostery/adblocker-electron": "2.20.6",
     "electron-updater": "6.8.11"
   },
   "devDependencies": {
